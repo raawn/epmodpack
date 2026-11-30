@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "add-mods.bat"
-hash = "94de6da7813c0b3e391fcfb6c4f3fc8854f243132e492a898efba9c1f513c323"
-
-[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "6e9c21a41c740cb7de92084242306a372464da053e7394e480ed1bf016af5375"
 metafile = true

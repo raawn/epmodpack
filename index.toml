@@ -531,18 +531,8 @@ hash = "62e54d6e86b05795ccbc20f67aee1324f3208f7c9245d20616557f366c864edf"
 metafile = true
 
 [[files]]
-file = "mods/rei.pw.toml"
-hash = "be2716e6d7d8936e79a06a7a8ec1e85e2fa1f966a9bd1bef224914a3765b884d"
-metafile = true
-
-[[files]]
 file = "mods/resourcify.pw.toml"
 hash = "f991be5c32281b75f4b1c3de7753d61d3fb4ca4aaab6a2915d8fb357c15f306f"
-metafile = true
-
-[[files]]
-file = "mods/roughly-enough-professions-rep.pw.toml"
-hash = "e85d8be6dedfbe66b739830acd6b9993e3632323a9eb2128d3fd60773dcaf734"
 metafile = true
 
 [[files]]

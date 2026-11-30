@@ -306,11 +306,6 @@ hash = "79cba17586f9e61435626c9e50fb3d860f26d31adf08c95511e0f37fe23a06cc"
 metafile = true
 
 [[files]]
-file = "mods/just-enough-resources-jer.pw.toml"
-hash = "f44efc77c534e473a35e6b667f6f28fe26d797fa21e5eaa89eb683bce8311823"
-metafile = true
-
-[[files]]
 file = "mods/just-hammers.pw.toml"
 hash = "b2c63697f6c9bc2c8716ad9a73561b98e6f45f1d6c61ffea5935c111cb44bcc0"
 metafile = true
@@ -538,11 +533,6 @@ metafile = true
 [[files]]
 file = "mods/rei.pw.toml"
 hash = "be2716e6d7d8936e79a06a7a8ec1e85e2fa1f966a9bd1bef224914a3765b884d"
-metafile = true
-
-[[files]]
-file = "mods/replaymod.pw.toml"
-hash = "9dff15938888c3a1e129792f9f11e76a211fcfa39fcf740132fe6fef813d4107"
 metafile = true
 
 [[files]]

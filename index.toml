@@ -1305,7 +1305,7 @@ metafile = true
 
 [[files]]
 file = "mods/moreculling.pw.toml"
-hash = "b0cef2e629e1304d1843cf2bb48c08cacf7beb1d18f28e02cb7f18507516446c"
+hash = "ef17659966145dcd7731d5d2bc6eb31af07422437ab39d6b977e1e02b06699ac"
 metafile = true
 
 [[files]]
@@ -1415,7 +1415,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "62e54d6e86b05795ccbc20f67aee1324f3208f7c9245d20616557f366c864edf"
+hash = "86f9e344fbd390fe38906fe31866f921b5f0dc2e61793323b4d90f24c71ed124"
 metafile = true
 
 [[files]]
@@ -1485,7 +1485,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "e791e635e65cfc7b73c8aa81277503b47d163f86e93f089dae32cbef5529886b"
+hash = "52abedd8d544cfe4bc625d3ec3bf5aacf60ae33c73db342fcb430b4f6b0cf0ed"
 metafile = true
 
 [[files]]

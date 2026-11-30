@@ -1,0 +1,13 @@
+name = "Not Enough Recipe Book [NERB]"
+filename = "nerb-fabric-0.6.2+26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bQh7xzFq/versions/vzHsnu7X/nerb-fabric-0.6.2%2B26.2.jar"
+hash-format = "sha512"
+hash = "500c13bd4bd2be65c1bf17a261eebdfb6ce6cbf651e606ef2165f8ffd46c17633f9ae78b3fb4b1c8a58f3fb5e7b828b22c2a7201d4e96e031082d09174677c2a"
+
+[update]
+[update.modrinth]
+mod-id = "bQh7xzFq"
+version = "vzHsnu7X"

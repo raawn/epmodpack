@@ -1,0 +1,13 @@
+name = "Smooth Gui"
+filename = "smoothgui-fabric-2.1.0+mc26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/j6yrZogB/versions/j1QfvfrF/smoothgui-fabric-2.1.0%2Bmc26.2.jar"
+hash-format = "sha512"
+hash = "e04325bfb7d1948046a9a71aa41350c205600fe893d247b7d2d73fc74047237b363081970310dafcdc2a349a7b0f6d0f8d557cabc50cabf57898109d1c8fa392"
+
+[update]
+[update.modrinth]
+mod-id = "j6yrZogB"
+version = "j1QfvfrF"

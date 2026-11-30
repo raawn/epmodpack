@@ -1,0 +1,13 @@
+name = "More Armor Trims"
+filename = "more-armor-trims-1.5.4-26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FGNYBAJ6/versions/mHjToaWG/more-armor-trims-1.5.4-26.2.jar"
+hash-format = "sha512"
+hash = "823f227b1a903903ee94a0fcdc9989e13b718a2fbf21eb4e9fbf43419bb35eb29519be1d97cf455ba6c7b9ebb4829c493e76eec0db10ecdd4269bf367393148c"
+
+[update]
+[update.modrinth]
+mod-id = "FGNYBAJ6"
+version = "mHjToaWG"

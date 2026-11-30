@@ -1,0 +1,13 @@
+name = "Armor Stand Arms"
+filename = "armor-stand-arms-v2.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GWFnD2zx/versions/gk7kwgUU/armor-stand-arms-v2.7.1.jar"
+hash-format = "sha512"
+hash = "ea64febc625083d01aa6c8338da704be4387c4a8842d89e87eb5f4ded716a900e3bf04e87e0d0c12f26e5157e16c287033010257a871162f13696a25d2496cbd"
+
+[update]
+[update.modrinth]
+mod-id = "GWFnD2zx"
+version = "gk7kwgUU"

@@ -1,0 +1,13 @@
+name = "YDM's Weapon Master"
+filename = "weaponmaster_ydm-fabric-26.2-4.4.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qi1sj2da/versions/eqYaSG8r/weaponmaster_ydm-fabric-26.2-4.4.4.jar"
+hash-format = "sha512"
+hash = "f02fb5c0b1f5c59325899859af3dc1f7221344db71c691033edd8373c50ff533e21747dc69a0c097e55f8b7d58f6c32971481091489ca93290e4ca4540e31495"
+
+[update]
+[update.modrinth]
+mod-id = "qi1sj2da"
+version = "eqYaSG8r"

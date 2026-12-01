@@ -1079,8 +1079,8 @@ hash = "e6459a6c589f1fad20a5ffa8e532d7687b36321bcad4c5429848a1678da1784e"
 metafile = true
 
 [[files]]
-file = "mods/espaceplaisir-addon.pw.toml"
-hash = "63d12304c214b3f311f06835ee7e3de84b3fb3f82dd2986cf619248bd966aff8"
+file = "mods/epamod.pw.toml"
+hash = "15035001adf383118ce4f992d0563e6342cfb51c44d247da9c3df10677405d1e"
 metafile = true
 
 [[files]]

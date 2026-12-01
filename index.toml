@@ -1080,7 +1080,7 @@ metafile = true
 
 [[files]]
 file = "mods/espaceplaisir-addon.pw.toml"
-hash = "e5b8203d415457d14d6d37613960576e8686680e55d6944093493b01fab0e04f"
+hash = "63d12304c214b3f311f06835ee7e3de84b3fb3f82dd2986cf619248bd966aff8"
 metafile = true
 
 [[files]]

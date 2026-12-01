@@ -1,0 +1,8 @@
+name = "EspacePlaisir Addon"
+filename = "espaceplaisir-addon-0.2.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/raawn/epamod/blob/main/espaceplaisir-addon-0.2.0.jar"
+hash-format = "sha256"
+hash = "2623aacc543f756752cea8f1daa039dd21c535d4ce0a0b811eb2678d1230043b"

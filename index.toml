@@ -1079,6 +1079,11 @@ hash = "e6459a6c589f1fad20a5ffa8e532d7687b36321bcad4c5429848a1678da1784e"
 metafile = true
 
 [[files]]
+file = "mods/espaceplaisir-addon.pw.toml"
+hash = "e13f891fbb0f6b5ed867553f8695eb7efa8734bc00b2585d93578210a68f5e72"
+metafile = true
+
+[[files]]
 file = "mods/euphoria-patches.pw.toml"
 hash = "aa331a8c82a9ed0ddaba9c75cb883c882c8df7d6edd9058a9d1a2590042b9816"
 metafile = true

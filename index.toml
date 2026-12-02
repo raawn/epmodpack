@@ -133,14 +133,6 @@ file = "config/etf_warnings.json"
 hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
-file = "config/euphoria_patcher/.data.json"
-hash = "76bb295c5b84cb36d009daa2d53fe4412e56a5d9128e3cafa74d37a39a55cfc4"
-
-[[files]]
-file = "config/euphoria_patcher/settings.toml"
-hash = "3d754b2d2c4a67af1ca4cc0aea863e0d2c7fb2e0991c6c63bfae9c4acf69af15"
-
-[[files]]
 file = "config/explorerscompass.json"
 hash = "2d47b22442868ca000a5eab03fab73c6ca7bb3e65b9eb36c37122ed173a44010"
 
@@ -615,22 +607,6 @@ hash = "ca794fc19e914fd503ef7dd0e3fa8c45c47710050c067093c0fce7052dd85b0b"
 [[files]]
 file = "config/skinlayers.json"
 hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
-
-[[files]]
-file = "config/skinshuffle/config.json"
-hash = "0d6294fc0ffa9dd4de922ac121cc8919df3057b77d26e46e680edbff2f920507"
-
-[[files]]
-file = "config/skinshuffle/presets.json"
-hash = "3989c94a25742e368db12b4e295a9cd8d60e857eee1eb5ada6fdc2b910603769"
-
-[[files]]
-file = "config/skinshuffle/skin-caches.json"
-hash = "77a90abe7b44a3b7bd18293cd4c22441af2f295346e1c1dd1befb11cb8181708"
-
-[[files]]
-file = "config/skinshuffle/skins/1804844577.png"
-hash = "b91a97313b2c13a6203c90af07ccde94e05af4a874f5034d3314d3d828167217"
 
 [[files]]
 file = "config/skyboxify.json"

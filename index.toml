@@ -1080,7 +1080,7 @@ metafile = true
 
 [[files]]
 file = "mods/epamod.pw.toml"
-hash = "de46dd5eab819d70c4f4f3dcbc7e85008e9bb4e05b53c7dfd062e3148d0eef1c"
+hash = "d80cf8c4e64374975669c23f6aaedd3b137101cdd4c8ba2b4cfa3e7b6da15cd4"
 metafile = true
 
 [[files]]

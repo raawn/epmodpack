@@ -970,11 +970,6 @@ hash = "56ebd716a6dc09ecca4f58c4be9d2027678ef55fa528762a867fb6548e735baf"
 metafile = true
 
 [[files]]
-file = "mods/continuity.pw.toml"
-hash = "57ec34a7f37b99e4638f5214d1de0bef916e981743d3648c57cad1e8e399982b"
-metafile = true
-
-[[files]]
 file = "mods/controlify.pw.toml"
 hash = "ec5f9718558d1fa373f59792ecf07e8ae8ee707727b0039fb3acd91677845e28"
 metafile = true

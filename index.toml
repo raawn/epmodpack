@@ -1455,11 +1455,6 @@ hash = "ff7728bfc0bb0d2ad44700b2cfeaa531ef40cb838307314fcefad4ee7a7472ac"
 metafile = true
 
 [[files]]
-file = "mods/smooth-scroll.pw.toml"
-hash = "cec425313e0671edd3b5e640a87a2da6dcf9a71ab608c935c9ed3836c4ca0380"
-metafile = true
-
-[[files]]
 file = "mods/smooth-swapping.pw.toml"
 hash = "750c36eda8614eee8517b9f3872e490da51da850752afe1ecc3860d3e6d56347"
 metafile = true

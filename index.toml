@@ -1055,11 +1055,6 @@ hash = "d80cf8c4e64374975669c23f6aaedd3b137101cdd4c8ba2b4cfa3e7b6da15cd4"
 metafile = true
 
 [[files]]
-file = "mods/euphoria-patches.pw.toml"
-hash = "aa331a8c82a9ed0ddaba9c75cb883c882c8df7d6edd9058a9d1a2590042b9816"
-metafile = true
-
-[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "92b82f8b031658ef32ab0d42fd6a8b726f797f193161621fd5ef04fd91e59c2b"
 metafile = true
@@ -1613,11 +1608,6 @@ file = "servers.dat"
 hash = "efe8501acf7dd38007982ccd5ec169a2662dd197db3bcfcd3a7b809ff99e5362"
 
 [[files]]
-file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "0d32bfe86e50ee8f5533cf53f1f1a3597f34df2ae2408b120f96bc4bbc723706"
-metafile = true
-
-[[files]]
-file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "71ef38dd4b5a0a9b3dda3770150e94b849ba3160010d0d023511e6941aa79e3e"
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "14f3669e6963af415d0af0915c3581c9c687bc87439ba9ab526b3353bef968ab"
 metafile = true

@@ -1,15 +1,15 @@
 name = "epamod"
-filename = "espaceplaisir-addon-0.4.0.jar"
+filename = "espaceplaisir-addon-0.5.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/raawn/epamod/releases/download/v0.4.0/espaceplaisir-addon-0.4.0.jar"
+url = "https://github.com/raawn/epamod/releases/download/0.5.0/espaceplaisir-addon-0.5.0.jar"
 hash-format = "sha256"
-hash = "28069d0d17472fc10f521c3c1b7d6c1e0e1149c9420e120ff7f8fac0e0a4f78d"
+hash = "257c3379d5dd3962d87facf7623928d6b4be6864317eed127217e963db1e5a99"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "raawn/epamod"
-tag = "v0.4.0"
+tag = "0.5.0"

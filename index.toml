@@ -770,7 +770,7 @@ hash = "c7aadae0d05facba05131e8d7260c864a76cbf2ed34e7504b223641e1d8770a9"
 
 [[files]]
 file = "config/waystones-common.toml"
-hash = "a6be924fac2f6d5652ffca4a654004b6b9529913925384a34019aa7b89d06a2e"
+hash = "18b8dcb0f635857becbcddf785c045e9a2bc00c8f58d94e95ad939b43fd54646"
 
 [[files]]
 file = "config/weaponmaster_ydm_config.properties"

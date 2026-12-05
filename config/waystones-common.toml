@@ -1,7 +1,7 @@
 [blueMap]
 
 # Controls whether Waystones' BlueMap integration should be loaded
-enabled = true
+enabled = false
 
 # If enabled, sharestones will be tracked as markers on BlueMap.
 includeSharestones = true
@@ -56,16 +56,16 @@ allowEveryoneToManageGlobalWaystones = false
 defaultVisibility = "activation"
 
 # Set to false to simply disable all cooldowns. See rules for more fine-grained control.
-enableCooldowns = true
+enableCooldowns = false
 
 # Set to false to simply disable all durability costs. See rules for more fine-grained control.
-enableDurability = true
+enableDurability = false
 
 # Set to true to enable warp modifier items for applying status effects on teleports.
 enableModifiers = true
 
 # Set to false to simply disable all xp costs. See rules for more fine-grained control.
-enableXpCosts = true
+enableXpCosts = false
 
 # List of entities that cannot be teleported, either as pet, leashed, or on warp plates.
 entityDenyList = [ "minecraft:wither" ]

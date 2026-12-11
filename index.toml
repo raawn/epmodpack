@@ -1305,6 +1305,10 @@ hash = "cabfbcc06137d4f721e4973c087315bb352d16208a704121182570f630b3d9a6"
 metafile = true
 
 [[files]]
+file = "mods/no-enderman-grief-v3.1.2.jar"
+hash = "8b5d07338e2745b4082b6b9ebbe98246b6e66299fb3668cce9e9377071aa99e3"
+
+[[files]]
 file = "mods/no-resource-pack-warnings.pw.toml"
 hash = "682a716c19937ef37283af76b1add4075917ba667bc08c8f1d07db65c88707b2"
 metafile = true
@@ -1313,6 +1317,10 @@ metafile = true
 file = "mods/no-telemetry.pw.toml"
 hash = "c5e7e0a3de03c138f587fc56dca70013978677e0cde2ad19024dc798178a49bd"
 metafile = true
+
+[[files]]
+file = "mods/nocreeperexplosion-26.1-26.2-1.0.0+fabric.jar"
+hash = "be0475c6ed224ec676259747aabc285b076abf8e00017e50a73d84766ce3e834"
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"

@@ -1,13 +1,13 @@
 name = "Chunks fade in"
-filename = "chunksfadein-fabric-3.0.28-26.2.jar"
+filename = "chunksfadein-fabric-3.0.30-26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/JaNmzvA8/versions/C2L8J5lF/chunksfadein-fabric-3.0.28-26.2.jar"
+url = "https://cdn.modrinth.com/data/JaNmzvA8/versions/5ko2U1AT/chunksfadein-fabric-3.0.30-26.2.jar"
 hash-format = "sha512"
-hash = "ab3798b95e9a3376752237034705c59e5a326dce0ea9eef35792073db5e9455cf9c987c6c17235d61f891e8408382e7a7738f16daffdc96376f2a232dbf6109f"
+hash = "2fb80b9982be414a9846d65f1ae63cbf34b05559ce993c9dc7632c3f08fe23ae59c22583c4bc612de10f36272dc33d31c33d668568c507a4d073e20dedc0f402"
 
 [update]
 [update.modrinth]
 mod-id = "JaNmzvA8"
-version = "C2L8J5lF"
+version = "5ko2U1AT"

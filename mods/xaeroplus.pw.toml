@@ -1,13 +1,13 @@
 name = "XaeroPlus"
-filename = "XaeroPlus-2.37.2+fabric-26.2-WM1.47.2-MM26.6.2.jar"
+filename = "XaeroPlus-2.37.3+fabric-26.2-WM1.47.3-MM26.6.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/EnPUzSTg/versions/GVT2mhmH/XaeroPlus-2.37.2%2Bfabric-26.2-WM1.47.2-MM26.6.2.jar"
+url = "https://cdn.modrinth.com/data/EnPUzSTg/versions/61d3eleZ/XaeroPlus-2.37.3%2Bfabric-26.2-WM1.47.3-MM26.6.3.jar"
 hash-format = "sha512"
-hash = "1ca696090b870e40944fc21c67ef149e11f1257b8cf71c0c9bb194495b4831a8faa4daced7c5c443e3a1628d99eda54d6d1f015779b5ce186f4605055f621d13"
+hash = "4850581ce46baf8f55b02b76c03a730fbfa2ed9661b12ce9f80f5cd2ae6a6861239214c5a2ef4a0ad093f96f415a60901c57bd3d41f27aa4a19957569cc3bcd6"
 
 [update]
 [update.modrinth]
 mod-id = "EnPUzSTg"
-version = "GVT2mhmH"
+version = "61d3eleZ"

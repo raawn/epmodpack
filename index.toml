@@ -1116,7 +1116,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "797fe84527953743c5a552fe92b0df3a4af6059662d65139ef88906d2d71fe4c"
+hash = "ff956831e66fa2021f0c1eff123cdfa1e04ffed9144a9288209c035923eeb53c"
 metafile = true
 
 [[files]]
